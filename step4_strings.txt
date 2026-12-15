@@ -1,0 +1,1 @@
+REA: String and data inspection
